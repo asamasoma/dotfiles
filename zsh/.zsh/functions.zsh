@@ -165,10 +165,6 @@ function retry() {
 function markdown() {
     pandoc -s -f markdown -t man "$*" | man -l -
 }
-# nullpointer url shortener
-function short() {
-  curl -F"shorten=$*" https://0x0.st
-}
 
 # Create a .tar.gz archive, using `zopfli`, `pigz` or `gzip` for compression
 function targz() {

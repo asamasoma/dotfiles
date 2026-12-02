@@ -10,6 +10,7 @@
 [core]
 	editor = vim
 	excludesfile = ~/.gitignore_global
+	ignorecase = false
 [alias]
 	co = checkout
 	ci = commit

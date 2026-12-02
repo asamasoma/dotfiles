@@ -25,6 +25,9 @@ else
   set clipboard=unnamedplus "Linux
 endif
 
+" ALE autocompletion
+let g:ale_completion_enabled=1
+
 " Easier code folding
 set foldmethod=syntax
 set foldlevelstart=99
